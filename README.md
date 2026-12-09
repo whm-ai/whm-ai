@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Rakan 👋</h1>
+<h1 align="center">Hi, I'm Rakan </h1>
 
 <p align="center">
   <b>Artificial Intelligence Student | Cybersecurity Enthusiast</b>
